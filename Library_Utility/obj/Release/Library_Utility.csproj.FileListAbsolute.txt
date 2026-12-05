@@ -1,0 +1,6 @@
+C:\Library-Management-System-main\Library_Utility\bin\Release\Library_Utility.dll
+C:\Library-Management-System-main\Library_Utility\bin\Release\Library_Utility.pdb
+C:\Library-Management-System-main\Library_Utility\obj\Release\Library_Utility.csproj.AssemblyReference.cache
+C:\Library-Management-System-main\Library_Utility\obj\Release\Library_Utility.csproj.CoreCompileInputs.cache
+C:\Library-Management-System-main\Library_Utility\obj\Release\Library_Utility.dll
+C:\Library-Management-System-main\Library_Utility\obj\Release\Library_Utility.pdb
